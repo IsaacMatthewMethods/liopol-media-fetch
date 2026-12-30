@@ -1,21 +1,21 @@
 {
-  "latest_version": "1.0.6",
+  "latest_version": "1.0.7",
   "min_required_version": "1.0.0",
-  "release_url": "https://github.com/IsaacMatthewMethods/liopol-media-fetch/releases/tag/v1.0.6",
-  "notes": "LMF Downloader v1.0.6: VidEmbed multi-stream, strict Ad Shield sandbox, 480+ catalog expansion, and browse grid pagination.",
+  "release_url": "https://github.com/IsaacMatthewMethods/liopol-media-fetch/releases/tag/v1.0.7",
+  "notes": "LMF Downloader v1.0.7: Redesigned unified Home feed (Movies + YouTube), isolated Movies & TV Series tabs, blended IMDb/TMDB + YouTube live search, fixed series details layout, and MX Player-grade Android & Web built-in movie player.",
   "windows": {
-    "version": "1.0.6",
-    "url": "https://github.com/IsaacMatthewMethods/liopol-media-fetch/releases/download/v1.0.6/LiopolMediaFetch-1.0.6-win64.msi",
-    "sha256": "4f63a9f7a34dc140ffc0b48b99a8d5e5060d6be99449f3e9536333a39f9f6ad9",
+    "version": "1.0.7",
+    "url": "https://github.com/IsaacMatthewMethods/liopol-media-fetch/releases/download/v1.0.7/LiopolMediaFetch-1.0.7-win64.msi",
+    "sha256": "17f0a4299640496e9ec798c4d8f6ac5b07d0ba4bfc82dbe6bf12c2a050557239",
     "installer_type": "msi",
-    "file_size": 561434624
+    "file_size": 561881088
   },
   "android": {
-    "version": "1.0.6",
-    "version_code": 106,
-    "url": "https://github.com/IsaacMatthewMethods/liopol-media-fetch/releases/download/v1.0.6/LiopolMediaFetch-1.0.6-android.apk",
-    "sha256": "69161d6f3bfe305c750a8f1875bca9ab499ad5200119829add483e8c6635f5ca",
+    "version": "1.0.7",
+    "version_code": 107,
+    "url": "https://github.com/IsaacMatthewMethods/liopol-media-fetch/releases/download/v1.0.7/LiopolMediaFetch-1.0.7-android.apk",
+    "sha256": "414d440a9a0e4e8bd3aa2209a9aa5c6bd7df334ec2580197e16e008c6efdfba8",
     "installer_type": "apk",
-    "file_size": 116864322
+    "file_size": 116981962
   }
 }
