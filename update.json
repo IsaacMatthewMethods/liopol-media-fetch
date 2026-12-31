@@ -1,21 +1,21 @@
 {
-  "latest_version": "1.0.8",
+  "latest_version": "1.0.9",
   "min_required_version": "1.0.0",
-  "release_url": "https://github.com/IsaacMatthewMethods/liopol-media-fetch/releases/tag/v1.0.8",
-  "notes": "LMF Downloader v1.0.8: New LMF Music studio player (5-band EQ, live visualizer, audio-only music search, Background Play & Android Now Playing controls), cleaner top UI with zero startup popups, Downloads tab rename, and 1-click Home Audio mode.",
+  "release_url": "https://github.com/IsaacMatthewMethods/liopol-media-fetch/releases/tag/v1.0.9",
+  "notes": "LMF Downloader v1.0.9: Fixed Music Player MP3 downloads, locked non-scrollable single-screen LMF Music with sub-tabs & Fullscreen toggle, animated left-to-right live music search bar, standalone LMF Music launcher icon installed alongside LMF Downloader (Android & Windows), and redesigned Downloads Hub.",
   "windows": {
-    "version": "1.0.8",
-    "url": "https://github.com/IsaacMatthewMethods/liopol-media-fetch/releases/download/v1.0.8/LiopolMediaFetch-1.0.8-win64.msi",
-    "sha256": "5daca1c854d4b33f3a240fc9aafc1d6d0a000daa1aa5b98b7614dc4b46b0c1ca",
+    "version": "1.0.9",
+    "url": "https://github.com/IsaacMatthewMethods/liopol-media-fetch/releases/download/v1.0.9/LiopolMediaFetch-1.0.9-win64.msi",
+    "sha256": "40353e0b61b761baa0ad6d3001ce5fd159d8c0f06703dfe74ec48c113d25465a",
     "installer_type": "msi",
-    "file_size": 564396032
+    "file_size": 564420608
   },
   "android": {
-    "version": "1.0.8",
-    "version_code": 108,
-    "url": "https://github.com/IsaacMatthewMethods/liopol-media-fetch/releases/download/v1.0.8/LiopolMediaFetch-1.0.8-android.apk",
-    "sha256": "d8df1e314b6b64859a2cd0b8b13d7057d21965f650a703849196794bda43ae64",
+    "version": "1.0.9",
+    "version_code": 109,
+    "url": "https://github.com/IsaacMatthewMethods/liopol-media-fetch/releases/download/v1.0.9/LiopolMediaFetch-1.0.9-android.apk",
+    "sha256": "cfb527369f2775fbc3db4789d1a6f730091758236413f2824d57cb2695ac616e",
     "installer_type": "apk",
-    "file_size": 117004098
+    "file_size": 117109463
   }
 }
